@@ -2,7 +2,7 @@
   "source": "Jaguar Land Rover Willow Grove syndicated inventory",
   "expected": 219,
   "count": 219,
-  "fetchedAt": "2026-12-08T01:58:15.963849+00:00",
+  "fetchedAt": "2026-12-08T18:21:49.843273+00:00",
   "vehicles": [
     {
       "vin": "SALYJ2EX6TA841281",
@@ -7472,7 +7472,7 @@
       "title": "2021 Land Rover Range Rover Sport",
       "condition": "Used",
       "mileage": 81166,
-      "price": 0,
+      "price": 30480,
       "url": "https://www.landroverwillowgrove.com/?s=SALWR2SU5MA786964",
       "image": null,
       "images": [],
