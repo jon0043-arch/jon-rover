@@ -1,8 +1,8 @@
 {
   "source": "Jaguar Land Rover Willow Grove syndicated inventory",
-  "expected": 270,
-  "count": 270,
-  "fetchedAt": "2026-12-26T12:59:38.650406+00:00",
+  "expected": 269,
+  "count": 269,
+  "fetchedAt": "2026-12-27T13:13:58.623556+00:00",
   "vehicles": [
     {
       "vin": "SALEJ7EX1T2630970",
@@ -7418,25 +7418,6 @@
       "images": [],
       "stock": "R27166",
       "exterior": "N/A",
-      "interior": "Ebony",
-      "interiorFamily": "black",
-      "features": [],
-      "year": 2027,
-      "make": "Land Rover",
-      "model": "Range Rover",
-      "trim": null
-    },
-    {
-      "vin": "SALKP9FU5VA413478",
-      "title": "2027 Land Rover Range Rover",
-      "condition": "New",
-      "mileage": 8,
-      "price": 130845,
-      "url": "https://www.landroverwillowgrove.com/?s=SALKP9FU5VA413478",
-      "image": null,
-      "images": [],
-      "stock": "R27162",
-      "exterior": "Fuji White",
       "interior": "Ebony",
       "interiorFamily": "black",
       "features": [],
